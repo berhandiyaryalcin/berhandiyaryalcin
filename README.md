@@ -1,15 +1,50 @@
-# 💫 About Me:
-I'm a developer and tech enthusiast focused on software development and game technologies, building strong programming fundamentals to turn ideas into real projects.<br><br>- 👾 Hi, I'm **Berhan**! I'm currently focusing on algorithmic thinking, data types, and core programming practices.<br>- 🎮 Passionate about game technologies and software development, aiming to create innovative and scalable projects.<br>- 🌱 Continuously learning and exploring new programming languages and modern development tools.<br>- 🔭 Working on personal and portfolio projects—some repositories are private for now and will be public soon.<br>- 🤝 Always open to new ideas, learning opportunities, and collaborating on software or game projects.
+<div align="right">
+  <a href="README.md">
+    <img src="https://img.shields.io/badge/Language-English-0052B4?style=for-the-badge" alt="English" />
+  </a>
+  <a href="README.tr.md">
+    <img src="https://img.shields.io/badge/Dil-Türkçe-E30A17?style=for-the-badge" alt="Türkçe" />
+  </a>
+</div>
 
+# 💫 Hakkımda
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=berhandiyaryalcin&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=berhandiyaryalcin&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=berhandiyaryalcin&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Yazılım geliştirme ve oyun teknolojileri alanlarına odaklanan, sağlam bir programlama temeli inşa ederek fikirleri projeye dönüştüren bir geliştiriciyim.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- 👾 Merhaba, ben **Berhan**! Algoritma mantığı, veri yapıları ve temel programlama pratikleri üzerine yoğunlaşıyorum.
+- 🎮 Oyun teknolojileri ve yazılım geliştirme dünyasında yenilikçi, ölçeklenebilir projeler üretmeyi hedefliyorum.
+- 🌱 Sürekli öğrenme disipliniyle yeni programlama dilleri ve modern geliştirme araçları keşfediyorum.
+- 🔭 Şu anda kendi gelişimim ve portföyüm için çeşitli projeler üzerinde çalışıyorum; bazı depolarım (repository) şimdilik gizli.
+- 🤝 Yeni fikirlere, bilgi paylaşımına ve yazılım/oyun projelerinde iş birliği yapmaya her zaman açığım.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+# 💻 Kullandığım Teknolojiler
+
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white)
+
+---
+
+# 📊 GitHub İstatistikleri
+
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=berhandiyaryalcin&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&locale=tr" alt="GitHub İstatistikleri" /><br/>
+  <img src="https://streak-stats.demolab.com/?user=berhandiyaryalcin&theme=transparent&hide_border=false&locale=tr" alt="GitHub Serisi" /><br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=berhandiyaryalcin&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact&locale=tr" alt="En Çok Kullanılan Diller" />
+</div>
+
+---
+
+### ✍️ Günün Geliştirici Sözü
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Günün Geliştirici Sözü" />
+</div>
+
+---
+
+<div align="center">
+  <a href="https://visitcount.itsvg.in">
+    <img src="https://komarev.com/ghpvc/?username=berhandiyaryalcin&label=Profil+Görüntülenme&icon=6&color=13" alt="Profil Görüntülenme" />
+  </a>
+</div>
